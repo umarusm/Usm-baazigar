@@ -1,2 +1,0 @@
-# Usm-baazigar
-Store
